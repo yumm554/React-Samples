@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400&display=swap');
+
+.f404-page1 {
+  font-family: Lexend Deca;
+  font-weight: 200;
+  font-size: 14px;
+  width: 100vw;
+  height: 100vh;
+  background-color: #6246b5;
+  background: linear-gradient(122deg, #6246b5 0%, #4a3076 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.f404-page-main-container {
+  background: url('../images/squigly-line.png') no-repeat center right;
+  background-size: 50%;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+}
+.f404-main-container {
+  width: 60vw;
+  height: 500px;
+  text-align: center;
+  display: grid;
+  align-items: center;
+}
+
+.module-border-wrap {
+  /* background: linear-gradient(122deg, #d3baf0 0%, #6e5aff 100%); 
+   padding: 10px; */
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.f404-main {
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 10px;
+  border-image: linear-gradient(180deg, #d3baf0 0%, #6e5aff 100%) 1;
+  backdrop-filter: brightness(0.9);
+
+  height: 100%;
+  position: relative;
+}
+
+.f404-body {
+  height: 100%;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+}
+
+.f404-main-heading {
+  font-size: 5.3vw;
+  text-shadow: 0px 1px 2px #000;
+  margin: 0;
+}
+
+.f404-main-para {
+  font-size: 1.7vw;
+  font-weight: 600;
+  text-shadow: 0px 1px 2px #000;
+  margin: 0 0 28% 0;
+}
+
+.btn {
+  border: 0px solid;
+  border-radius: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1vw;
+  font-weight: 600;
+  text-shadow: 0px 0px 2px #000;
+}
+
+.f04-page1-header-container {
+  position: absolute;
+  width: -webkit-fill-available;
+  display: grid;
+  grid-template-columns: 0.1fr 0.1fr auto;
+  align-items: center;
+  padding: 2.3vw;
+}
+.svg-icon.menu {
+  display: flex;
+  width: 3vw;
+  height: 3vw;
+}
+.f04-page1-logo-heading {
+  margin: 0;
+  font-size: 1.72vw;
+  letter-spacing: -0.9px;
+}
+.f04-page1-logo-heading-span {
+  font-size: 1.2vw;
+  font-weight: 300;
+}
+.logo-heading-span-span {
+  font-style: italic;
+}
+.f04-page1-logo-btn-div {
+  text-align: end;
+}
+.f04-page1-logo-btn {
+  width: fit-content;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .f404-main-container {
+    width: 70vw;
+    height: 70vh;
+  }
+  .f404-main-heading {
+    font-size: 8.3vw;
+  }
+  .f404-main-para {
+    font-size: 2.5vw;
+  }
+  .btn {
+    font-size: 1.6vw;
+  }
+  .svg-icon.menu {
+    width: 5.5vw;
+    height: 5.5vw;
+  }
+  .f04-page1-logo-heading {
+    font-size: 2.72vw;
+  }
+  .f04-page1-logo-heading-span {
+    font-size: 2vw;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .f404-main-container {
+    width: 100vw;
+    height: 100%;
+  }
+  .module-border-wrap {
+    border-radius: 0;
+  }
+  .f404-main {
+    border-image: none;
+  }
+  .f04-page1-header-container {
+    padding: 4vw;
+  }
+  .f404-page-main-container {
+    background-repeat: repeat-y;
+  }
+  .f404-main-heading {
+    font-size: 16.5vw;
+  }
+  .f404-main-para {
+    font-size: 3.7vw;
+  }
+  .btn {
+    font-size: 3vw;
+  }
+  .svg-icon.menu {
+    width: 10vw;
+    height: 10vw;
+  }
+  .f04-page1-logo-heading {
+    font-size: 5vw;
+  }
+  .f04-page1-logo-heading-span {
+    font-size: 3.5vw;
+  }
+}

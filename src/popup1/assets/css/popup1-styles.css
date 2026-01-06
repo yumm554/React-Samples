@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@500&display=swap');
+.popup1 {
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  font-family: Poppins;
+  background-color: #303030;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.popup-main-container {
+  width: 70%;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 61.5% 50%;
+  justify-items: end;
+  align-items: center;
+}
+
+.popup-form-main-container {
+  width: -webkit-fill-available;
+  height: -webkit-fill-available;
+  padding: 9%;
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  background-color: #fff;
+}
+.main-container-heading {
+  font-size: 3vw;
+  color: #ce1103;
+  margin: 0;
+  width: 100%;
+}
+.main-container-para {
+  font-family: Comfortaa;
+  font-size: 1.2vw;
+  width: 70%;
+}
+
+.image-container {
+  display: grid;
+  align-items: center;
+  width: 100%;
+  height: -webkit-fill-available;
+  position: relative;
+  z-index: 1;
+}
+
+.popup-image-container {
+  display: grid;
+  align-items: center;
+  border: 2px solid #fff;
+  border-left: 0px solid;
+  width: 60%;
+  height: -webkit-fill-available;
+  justify-items: center;
+}
+
+.popup-img {
+  width: 160%;
+  height: auto;
+  z-index: -1;
+}
+
+.popup-form {
+  position: relative;
+  width: 90%;
+  margin-top: 10%;
+  margin-bottom: 4%;
+  display: grid;
+  grid-template-columns: 33% 67%;
+  height: 3.8vw;
+  align-items: center;
+  justify-content: space-between;
+}
+.popup-form-submit-button {
+  border-radius: 150px;
+  border: 0px solid;
+  height: 100%;
+  padding: 0;
+  background-color: #ce1103;
+  color: #fff;
+  font-size: 1.2vw;
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+.popup-form-input {
+  padding-left: 11%;
+  position: absolute;
+  right: 0;
+  border-radius: 150px;
+  background-color: #f5f5f5;
+  width: 76%;
+  height: 100%;
+  border: 0px solid;
+  border-top: 3px ridge #f3efef;
+}
+
+.popup-form-input::placeholder {
+  position: absolute;
+  font-size: 1vw;
+  top: 35%;
+}
+
+input:focus,
+input:active {
+  background-color: #f5f5f5;
+  border: 0px solid;
+  border-top: 3px ridge #f3efef;
+  outline: 0px solid;
+}
+
+::placeholder {
+  text-decoration: underline;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .popup-main-container {
+    width: 89%;
+  }
+  .main-container-heading {
+    font-size: 4.4vw;
+  }
+  .main-container-para {
+    font-size: 1.7vw;
+    width: 90%;
+  }
+  .popup-form {
+    height: 5vw;
+  }
+  .popup-form-submit-button {
+    font-size: 1.7vw;
+  }
+  .popup-form-input::placeholder {
+    font-size: 1.5vw;
+    top: 30%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .main-container-heading {
+    font-size: 4.6vw;
+  }
+  .popup-main-container {
+    width: 93%;
+  }
+  .main-container-para {
+    font-size: 1.9vw;
+    width: 90%;
+  }
+  .popup-form {
+    height: 5.8vw;
+  }
+  .popup-form-submit-button {
+    font-size: 1.9vw;
+  }
+  .popup-form-input::placeholder {
+    font-size: 1.7vw;
+    top: 20%;
+  }
+}

@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400&display=swap');
+
+.f404-page3 {
+  font-family: Lexend Deca;
+  font-weight: 200;
+  font-size: 14px;
+  width: 100%;
+  height: 100vh;
+  color: #242323;
+  background-color: #faebd7;
+  overflow: hidden;
+}
+.f404-page3-overlay {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 99;
+}
+
+.custom-background {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+}
+.example {
+  width: 100%;
+  height: 100%;
+}
+.f404-page3-main-container {
+  position: relative;
+  height: 100%;
+  /* background-color: #faebd7; */
+}
+.f404-page3-main {
+  height: 100%;
+  display: grid;
+  grid-template-rows: 0fr auto;
+}
+.page3-header-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 30%);
+  align-items: center;
+  justify-content: space-between;
+  padding: 2% 3%;
+}
+
+.f404-page3-body {
+  padding: 0 8% 8% 8%;
+  width: 110vh;
+  display: grid;
+  align-items: center;
+}
+
+.f404-page3-error {
+  font-size: 1.5vh;
+  width: fit-content;
+  background-color: #cecdcd;
+  border-radius: 20px;
+  padding: 5px 8px;
+}
+
+.f404-page3-main-heading {
+  font-size: 6.15vh;
+  margin: 0;
+}
+.page3-logo-heading {
+  font-size: 4.3vh;
+}
+.f404-page3-main-para {
+  font-size: 2.35vh;
+  font-weight: 300;
+  margin: 16px 0 25px 0;
+}
+
+.page3-logo-btn,
+.f404-page3-main-button {
+  border: 1px solid #000;
+  border-radius: 15px;
+  background-color: transparent;
+  font-weight: 300;
+  padding: 3% 6%;
+  font-size: 2.05vh;
+  width: fit-content;
+}
+.page3-logo-btn-div {
+  display: flex;
+  justify-content: flex-end;
+}
+.page3-logo-btn {
+  padding: 3% 6%;
+  border-radius: 13px;
+}
+.header-container {
+  position: absolute;
+  width: -webkit-fill-available;
+  display: grid;
+  grid-template-columns: 0.1fr 0.1fr auto;
+  align-items: center;
+  padding: 30px;
+}
+.svg-icon {
+  display: flex;
+}
+.svg-circle {
+  transition: all 1.5s;
+}
+.logo-heading {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: -0.9px;
+}
+.logo-heading-span {
+  font-size: 16px;
+  font-weight: 300;
+}
+.logo-heading-span-span {
+  font-style: italic;
+}
+.logo-btn-div {
+  text-align: end;
+}
+.logo-btn {
+  width: fit-content;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .f404-page3-body {
+    width: 100%;
+    padding: 0 7% 24% 7%;
+  }
+  .f404-page3-main-heading {
+    font-size: 5vh;
+  }
+  .page3-header-container {
+    padding: 2% 7%;
+    grid-template-columns: 20% 80%;
+  }
+  .f404-page3-body-mainy {
+    display: grid;
+    height: 100%;
+    align-content: space-evenly;
+  }
+  .cus-shape {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .f404-page3-body {
+    width: 100%;
+    padding: 0 7% 24% 7%;
+  }
+  .f404-page3-main-heading {
+    font-size: 5vh;
+  }
+  .page3-header-container {
+    padding: 2% 7%;
+    grid-template-columns: 20% 80%;
+  }
+  .f404-page3-body-mainy {
+    display: grid;
+    height: 100%;
+    align-content: space-evenly;
+  }
+  .cus-shape {
+    display: none;
+  }
+}

@@ -1,0 +1,216 @@
+.popup3-main * {
+  box-sizing: content-box;
+}
+.popup3-main {
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  background: url('../images/background.png') no-repeat top;
+  background-color: #212a1c;
+  background-size: cover;
+  color: #212a1c;
+  text-align: center;
+  font-weight: 400;
+}
+
+.popup3-popup-container {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(54, 36, 14, 0.2);
+  backdrop-filter: brightness(0.3);
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup3-popup-main {
+  width: 40vw;
+  display: grid;
+  grid-template-rows: 10vw 32vw;
+  grid-auto-columns: 100%;
+  align-items: start;
+  align-content: space-around;
+  justify-content: center;
+  position: relative;
+}
+.popup3-popup-image {
+  position: relative;
+  height: 100%;
+  z-index: 9;
+  text-align: center;
+}
+
+.lemons {
+  border-radius: 200px;
+  width: 18vw;
+  height: 18vw;
+  padding: 3% 3% 2% 3%;
+  background-color: #fff;
+  object-position: right;
+  filter: drop-shadow(0px 0px 2px grey);
+  object-fit: cover;
+}
+.popup3-popup-content-main {
+  height: 100%;
+  display: grid;
+  align-items: end;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 5vw 4vw 3.5vw 4vw;
+  position: relative;
+  box-sizing: border-box;
+}
+.popup3-content-position {
+  width: 100%;
+  display: grid;
+  grid-template-rows: 0fr 0fr auto 0fr;
+  grid-row-gap: 9%;
+  height: 65%;
+}
+.popup3-cross-icon {
+  width: 2.5vw;
+  height: 2.5vw;
+  position: absolute;
+  top: 2.4%;
+  left: 2%;
+  display: flex;
+  border-radius: 5px;
+  width: fit-content;
+}
+.popup3-popup-content-main-heading {
+  font-size: 2vw;
+  font-weight: 700;
+  margin: 0;
+}
+.popup3-popup-content-main-para {
+  font-size: 1.3vw;
+  margin: 0;
+}
+.popup3-email-input {
+  height: 100%;
+  background-color: transparent;
+  border: 1px solid #d9dadf;
+  padding: 0% 12%;
+  border-radius: 90px;
+  width: -webkit-fill-available;
+}
+.popup3-email-input::placeholder {
+  font-size: 1.1vw;
+  position: absolute;
+  top: 33%;
+  text-decoration: none;
+}
+.popup3-email-input:focus,
+.popup3-email-input:active {
+  background-color: transparent;
+  border: 1px solid #d9dadf;
+  outline: 0 solid;
+}
+.subscribe-container {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 68% 28%;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+}
+
+.subs-buttons {
+  padding: 0;
+  background-color: transparent;
+  color: #212a1c;
+  font-size: 1.2vw;
+  border: 0px solid;
+  text-decoration: underline;
+  border-radius: 90px;
+}
+.centralize-btn {
+  text-align: center;
+}
+.subs-success-btn {
+  padding: 0;
+  height: 100%;
+  text-decoration: none;
+  background-color: #212a1c;
+  color: #fff;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  .popup3-popup-content-main {
+    padding: 5vw 7vw 4.5vw 7vw;
+    border-radius: 15px;
+  }
+
+  .popup3-popup-main {
+    grid-template-rows: 17vw 55vw;
+  }
+  .popup3-popup-main {
+    width: 75vw;
+  }
+  .popup3-content-position {
+    grid-row-gap: 10%;
+    height: 60%;
+  }
+  .popup3-popup-content-main-heading {
+    font-size: 3.5vw;
+  }
+  .popup3-popup-content-main-para {
+    font-size: 2.2vw;
+  }
+  .popup3-cross-icon {
+    width: 3.5vw;
+    height: 3.5vw;
+  }
+  .subs-buttons {
+    font-size: 2.2vw;
+  }
+  .lemons {
+    width: 30vw;
+    height: 30vw;
+  }
+  .popup3-email-input::placeholder {
+    position: absolute;
+    top: 35%;
+    font-size: 2vw;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .popup3-popup-content-main {
+    padding: 5vw 7vw 4.5vw 7vw;
+    border-radius: 10px;
+  }
+
+  .popup3-popup-main {
+    grid-template-rows: 17vw 60vw;
+  }
+  .popup3-popup-main {
+    width: 80vw;
+  }
+  .popup3-content-position {
+    grid-row-gap: 9%;
+    height: 65%;
+  }
+  .popup3-popup-content-main-heading {
+    font-size: 4vw;
+  }
+  .popup3-popup-content-main-para {
+    font-size: 2.7vw;
+  }
+  .popup3-cross-icon {
+    width: 3.5vw;
+    height: 3.5vw;
+  }
+  .subs-buttons {
+    font-size: 2.7vw;
+  }
+  .lemons {
+    width: 33vw;
+    height: 33vw;
+  }
+  .popup3-email-input::placeholder {
+    position: absolute;
+    top: 35%;
+    font-size: 2.5vw;
+  }
+}
